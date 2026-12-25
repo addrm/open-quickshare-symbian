@@ -1,41 +1,40 @@
-# Open QuickShare untuk Symbian Anna/Belle
+# Open QuickShare for Symbian Anna/Belle
 
-Kirim dan terima file, teks, dan tautan lewat **Quick Share** (Android / Windows) di HP Symbian Anna/Belle,
-lewat jaringan Wi-Fi yang sama. Tampilannya Avkon, komponen bawaan Symbian.
+Send and receive files, text and links with **Quick Share** (Android / Windows) on Symbian Anna/Belle phones,
+over the same Wi-Fi network. The interface uses Avkon, Symbian's native UI. Unofficial. The app's interface is in
+Indonesian.
 
-*Quick Share for Symbian Anna/Belle phones, over the same Wi-Fi network. Unofficial; the interface is in Indonesian.
-Download it under Releases. It installs on hacked phones only.*
+BlackBerry 10 version: [open-quickshare-bb10](https://github.com/addrm/open-quickshare-bb10)
 
-Versi BlackBerry 10: [open-quickshare-bb10](https://github.com/addrm/open-quickshare-bb10)
-
-| Versi 0.4.1 | |
+| Version 0.4.1 | |
 |---|---|
-| Terima dari Quick Share Windows | berhasil di HP |
-| Menu Kirim di sistem (Pengelola file dll.) | berhasil di HP |
-| Kirim ke Quick Share Windows | belum dipastikan |
+| Receive from Quick Share for Windows | works on a phone |
+| System Send menu (File manager etc.) | works on a phone |
+| Send to Quick Share for Windows | not confirmed yet |
 
-"Berhasil di HP" dicoba pada versi sebelumnya. 0.4.1 memperbaiki file besar yang terputus setelah 30 detik;
-perbaikan itu lulus uji di PC, tetapi belum dipastikan di HP.
+"Works on a phone" was tested with an earlier version. 0.4.1 fixes large files being cut off after 30 seconds;
+the fix passes the PC tests but is not confirmed on a phone yet.
 
-## Pasang
+## Install
 
-Unduh berkas `.sis` di Releases. Paket ini ditandatangani sendiri dan memuat plug-in menu Kirim dengan hak akses
-sistem, jadi **hanya bisa dipasang di HP yang sudah di-hack**. Restart HP setelah memasang.
+Download the `.sis` file from Releases. The package is self-signed and contains a Send menu plug-in with system
+capabilities, so **it installs on hacked phones only**. Restart the phone after installing.
 
-HP dan perangkat lawan harus tersambung ke Wi-Fi yang sama. Cocokkan PIN sebelum menerima.
-Bluetooth dan Wi-Fi Direct tidak didukung. Log ada di `C:\data\oqs_log.txt`.
+The phone and the other device must be on the same Wi-Fi network. Compare the PIN before you accept.
+Bluetooth and Wi-Fi Direct are not supported. The log is at `C:\data\oqs_log.txt`.
 
 ## Build
 
-- Qt SDK dengan Symbian^3 Qt 4.7.4, lalu `symbian\build.bat`. Kunci tanda tangan dibuat otomatis di
-  `symbian\kunci` dan tidak ikut di repo ini. Skrip menambal `QtNetwork.dso` di SDK (aslinya disimpan).
-- Uji di PC: `symbian\uji\uji.bat`.
+- Qt SDK with Symbian^3 Qt 4.7.4, then `symbian\build.bat`. A signing key is created automatically in
+  `symbian\kunci` and is not part of this repository. The script patches `QtNetwork.dso` in the SDK (the original
+  is kept).
+- PC tests: `symbian\uji\uji.bat`.
 
-Lokasi SDK ditulis langsung di skrip `.bat`; sesuaikan dengan komputermu.
+The SDK paths are hard-coded in the `.bat` scripts; adjust them to your computer.
 
-## Lisensi
+## License
 
-[GPL-3.0](LICENSE). Protokol dan ikon berasal dari
-[open-quickshare](https://github.com/ignotusbucius/open-quickshare), yang berbasis
-[rquickshare](https://github.com/Martichou/rquickshare). Memuat
-[mbedTLS](https://github.com/Mbed-TLS/mbedtls). Tidak terkait dengan Google atau Nokia.
+[GPL-3.0](LICENSE). The protocol and the icon come from
+[open-quickshare](https://github.com/ignotusbucius/open-quickshare), which is based on
+[rquickshare](https://github.com/Martichou/rquickshare). Contains
+[mbedTLS](https://github.com/Mbed-TLS/mbedtls). Not affiliated with Google or Nokia.
