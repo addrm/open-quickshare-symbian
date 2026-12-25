@@ -1,0 +1,112 @@
+// Avkon resources of the UI (avkonui.cpp). The names in the phone's menu are in qmake's openquickshare.rss.
+NAME OQSU
+#include <eikon.rh>
+#include <avkon.rh>
+#include <avkon.rsg>
+#include <avkon.hrh>
+#include "oqs_ui.hrh"
+
+RESOURCE RSS_SIGNATURE { }
+RESOURCE TBUF { buf = "Open QuickShare"; }
+RESOURCE EIK_APP_INFO { menubar = r_oqs_menubar; cba = r_oqs_cba; }
+
+RESOURCE CBA r_oqs_cba
+    {
+    buttons =
+        {
+        CBA_BUTTON { id = EAknSoftkeyOptions; txt = "Pilihan"; },
+        CBA_BUTTON { id = EAknSoftkeyExit; txt = "Keluar"; }
+        };
+    }
+
+RESOURCE MENU_BAR r_oqs_menubar { titles = { MENU_TITLE { menu_pane = r_oqs_menu; } }; }
+RESOURCE MENU_PANE r_oqs_menu
+    {
+    items =
+        {
+        MENU_ITEM { command = EOqsFile; txt = "Pilih file"; },
+        MENU_ITEM { command = EOqsLog; txt = "Pilih log"; },
+        MENU_ITEM { command = EOqsText; txt = "Kirim teks"; },
+        MENU_ITEM { command = EOqsClearOut; txt = "Hapus pilihan kirim"; },
+        MENU_ITEM { command = EOqsCancel; txt = "Batalkan transfer"; },
+        MENU_ITEM { command = EOqsClearHistory; txt = "Hapus riwayat"; },
+        MENU_ITEM { command = EOqsAbout; txt = "Tentang"; },
+        MENU_ITEM { command = EAknCmdExit; txt = "Keluar"; }
+        };
+    }
+
+RESOURCE CBA r_oqs_cba_terima
+    {
+    buttons =
+        {
+        CBA_BUTTON { id = EAknSoftkeyYes; txt = "Terima"; },
+        CBA_BUTTON { id = EAknSoftkeyNo; txt = "Tolak"; }
+        };
+    }
+
+RESOURCE DIALOG r_oqs_terima
+    {
+    flags = EGeneralQueryFlags;
+    buttons = r_oqs_cba_terima;
+    items =
+        {
+        DLG_LINE
+            {
+            type = EAknCtQuery;
+            id = EGeneralQuery;
+            control = AVKON_CONFIRMATION_QUERY { layout = EConfirmationQueryLayout; label = ""; };
+            }
+        };
+    }
+
+RESOURCE DIALOG r_oqs_yakin
+    {
+    flags = EGeneralQueryFlags;
+    buttons = R_AVKON_SOFTKEYS_YES_NO;
+    items =
+        {
+        DLG_LINE
+            {
+            type = EAknCtQuery;
+            id = EGeneralQuery;
+            control = AVKON_CONFIRMATION_QUERY { layout = EConfirmationQueryLayout; label = ""; };
+            }
+        };
+    }
+
+RESOURCE DIALOG r_oqs_teks
+    {
+    flags = EGeneralQueryFlags;
+    buttons = R_AVKON_SOFTKEYS_OK_CANCEL;
+    items =
+        {
+        DLG_LINE
+            {
+            type = EAknCtQuery;
+            id = EGeneralQuery;
+            control = AVKON_DATA_QUERY
+                {
+                layout = EDataLayout;
+                label = "";
+                control = EDWIN { flags = EEikEdwinResizable; maxlength = 1000; width = 25; lines = 4; };
+                };
+            }
+        };
+    }
+
+RESOURCE AVKON_LIST_QUERY r_oqs_daftar
+    {
+    softkeys = R_AVKON_SOFTKEYS_SELECT_CANCEL;
+    items =
+        {
+        AVKON_LIST_QUERY_DLG_LINE
+            {
+            control = AVKON_LIST_QUERY_CONTROL
+                {
+                listtype = EAknCtSinglePopupMenuListBox;
+                listbox = AVKON_LIST_QUERY_LIST { };
+                heading = "Pilih";
+                };
+            }
+        };
+    }

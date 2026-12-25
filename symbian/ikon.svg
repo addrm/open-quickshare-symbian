@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ikon open-quickshare (github.com/ignotusbucius/open-quickshare, GPL-3.0), digambar ulang sebagai vektor: Symbian butuh SVG-Tiny
+     tanpa perintah busur A. Bila gambar berubah, naikkan IKON di build.bat: Symbian meng-cache ikon per nama berkas. -->
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" baseProfile="tiny" width="88" height="88" viewBox="0 0 88 88">
+<defs>
+<linearGradient id="pelat" x1="0" y1="47" x2="0" y2="464" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4efa91"/><stop offset="0.5" stop-color="#38e27a"/><stop offset="1" stop-color="#23cd65"/></linearGradient>
+<linearGradient id="ekor" x1="0" y1="108" x2="0" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0.00" stop-color="#ecfdf1"/><stop offset="0.28" stop-color="#dcf9e7"/><stop offset="0.62" stop-color="#96f0b9"/><stop offset="1.00" stop-color="#4de689"/></linearGradient>
+</defs>
+<g transform="translate(-5.02 -5.02) scale(0.19185)">
+<rect x="47" y="47" width="417" height="417" rx="86" ry="86" fill="url(#pelat)"/>
+<path fill="url(#ekor)" d="M249.8 108.1 C287.7 106.8 324.7 120.0 353.1 145.2 C381.5 170.3 399.1 205.3 402.4 243.1 C403.8 259.0 379.9 261.1 378.5 245.2 C375.8 213.6 361.0 184.2 337.2 163.1 C313.4 142.1 282.4 131.0 250.7 132.1 Z"/>
+<path fill="none" stroke="#ecfdf1" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" d="M119 221 C129 163 183 120 255 120"/>
+<path fill="none" stroke="#ecfdf1" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" d="M119 221 L244 221 M214 187 L248 221 L214 256"/>
+<g transform="matrix(-1 0 0 -1 510 512)">
+<path fill="url(#ekor)" d="M249.8 108.1 C287.7 106.8 324.7 120.0 353.1 145.2 C381.5 170.3 399.1 205.3 402.4 243.1 C403.8 259.0 379.9 261.1 378.5 245.2 C375.8 213.6 361.0 184.2 337.2 163.1 C313.4 142.1 282.4 131.0 250.7 132.1 Z"/>
+<path fill="none" stroke="#ecfdf1" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" d="M119 221 C129 163 183 120 255 120"/>
+<path fill="none" stroke="#ecfdf1" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" d="M119 221 L244 221 M214 187 L248 221 L214 256"/>
+</g>
+</g>
+</svg>

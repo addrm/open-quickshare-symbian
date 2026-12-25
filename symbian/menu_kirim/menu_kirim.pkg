@@ -1,0 +1,9 @@
+; Entri "Quick Share" di menu Kirim sistem. Disertakan di dalam .sis aplikasi (quickshare.pro). Butuh HP yang di-hack (izin ALL -TCB).
+&EN
+#{"Quick Share di menu Kirim"},(0xE0A15E02),0,3,0
+%{"Open QuickShare"}
+:"Open QuickShare"
+[0x20022E6D],0,0,0,{"S60ProductID"}
+[0x20032DE7],0,0,0,{"S60ProductID"}
+"\QtSDK\Symbian\SDKs\Symbian3Qt474\epoc32\release\armv5\urel\oqskirim.dll"-"c:\sys\bin\oqskirim.dll"
+"\QtSDK\Symbian\SDKs\Symbian3Qt474\epoc32\data\z\resource\plugins\oqskirim.rsc"-"c:\resource\plugins\oqskirim.rsc"

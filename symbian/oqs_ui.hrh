@@ -1,0 +1,2 @@
+// Commands of the Pilihan menu.
+enum TOqsCommand { EOqsFile = 0x6101, EOqsLog, EOqsText, EOqsClearOut, EOqsCancel, EOqsClearHistory, EOqsAbout };

@@ -1,0 +1,25 @@
+# Kunci tanda tangan: rahasia, jangan pernah masuk git. Cadangkan sendiri.
+symbian/kunci/
+*.key
+*.cer
+*.p12
+*.csk
+debugtoken*
+
+# Hasil build
+*.bar
+*.sis
+*.log
+arm/
+assets/.assets.index
+translations/*.qm
+rilis/
+symbian/out/
+symbian/uji/build/
+
+# Dibuat ulang oleh qmake (symbian/build.bat)
+symbian/.make.cache
+symbian/Makefile
+symbian/bld.inf
+symbian/moc_*.cpp
+symbian/openquickshare*

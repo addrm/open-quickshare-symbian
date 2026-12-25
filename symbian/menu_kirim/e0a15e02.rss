@@ -1,0 +1,25 @@
+#include <ecom/registryinfo.rh>
+#include <SendingServiceInterfaceUids.hrh>
+
+RESOURCE REGISTRY_INFO r_info
+    {
+    dll_uid = 0xE0A15E02;
+    interfaces =
+        {
+        INTERFACE_INFO
+            {
+            interface_uid = KSendUiSendingServiceInterface;
+            implementations =
+                {
+                IMPLEMENTATION_INFO
+                    {
+                    implementation_uid = 0xE0A15E03;
+                    version_no = 1;
+                    display_name = "Quick Share";
+                    default_data = "";
+                    opaque_data = "";
+                    }
+                };
+            }
+        };
+    }

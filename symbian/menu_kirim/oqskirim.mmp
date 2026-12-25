@@ -1,0 +1,16 @@
+TARGET          oqskirim.dll
+TARGETTYPE      PLUGIN
+UID             0x10009D8D 0xE0A15E02
+VENDORID        0
+// Dimuat ke dalam aplikasi sistem, jadi izinnya harus mencakup izin aplikasi itu: hanya terpasang di HP yang di-hack.
+CAPABILITY      ALL -TCB
+
+SYSTEMINCLUDE   \epoc32\include \epoc32\include\ecom \epoc32\include\mw \epoc32\include\platform \epoc32\include\platform\mw
+SOURCEPATH      .
+SOURCE          kirim.cpp
+
+START RESOURCE  e0a15e02.rss
+TARGET          oqskirim.rsc
+END
+
+LIBRARY         euser.lib efsrv.lib cone.lib apgrfx.lib apparc.lib ws32.lib etext.lib charconv.lib bafl.lib sendui.lib
