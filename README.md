@@ -36,5 +36,7 @@ The SDK paths are hard-coded in the `.bat` scripts; adjust them to your computer
 
 [GPL-3.0](LICENSE). The protocol and the icon come from
 [open-quickshare](https://github.com/ignotusbucius/open-quickshare), which is based on
-[rquickshare](https://github.com/Martichou/rquickshare). Contains
+[rquickshare](https://github.com/Martichou/rquickshare). This is a modified version:
+the Wi-Fi part of the protocol was rewritten in C++ for Symbian in December 2026.
+Contains
 [mbedTLS](https://github.com/Mbed-TLS/mbedtls). Not affiliated with Google or Nokia.
