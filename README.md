@@ -10,10 +10,9 @@ BlackBerry 10 version: [open-quickshare-bb10](https://github.com/addrm/open-quic
 |---|---|
 | Receive from Quick Share for Windows | works on a phone |
 | System Send menu (File manager etc.) | works on a phone |
-| Send to Quick Share for Windows | not confirmed yet |
+| Send to Quick Share for Windows | works on a phone |
 
-"Works on a phone" was tested with an earlier version. 0.4.1 fixes large files being cut off after 30 seconds;
-the fix passes the PC tests but is not confirmed on a phone yet.
+0.4.1 fixes large files being cut off after 30 seconds; a 13 MB file from a PC now arrives on a phone.
 
 ## Install
 
